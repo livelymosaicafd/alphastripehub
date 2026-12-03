@@ -40,11 +40,25 @@ void count_vowels() {
     (void)vowels;
 }
 
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
+void fibonacci_step() {
+    int f0 = 0, f1 = 1;
+    for (int i = 0; i < 10; ++i) {
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)f1;
+}
+
 extern "C" int lucid_bridge();
-extern "C" void vivid_thicket();
-extern "C" void calm_thorn();
-extern "C" void frost_cove();
-extern "C" void radiant_hollow();
+extern "C" void gentle_lantern();
+extern "C" void verdant_meadow();
 
 int main() {
     binomial_small();
@@ -52,9 +66,9 @@ int main() {
     gcd_triple();
     arithmetic_sum();
     count_vowels();
-    vivid_thicket();
-    calm_thorn();
-    frost_cove();
-    radiant_hollow();
+    shift_right();
+    fibonacci_step();
+    gentle_lantern();
+    verdant_meadow();
     return lucid_bridge();
 }
