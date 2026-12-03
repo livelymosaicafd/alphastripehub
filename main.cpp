@@ -31,16 +31,6 @@ void shift_right() {
     (void)shifted;
 }
 
-void fibonacci_step() {
-    int f0 = 0, f1 = 1;
-    for (int i = 0; i < 10; ++i) {
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)f1;
-}
-
 void count_down() {
     int acc = 0;
     for (int i = 8; i > 0; --i) acc += i;
@@ -56,32 +46,18 @@ void gcd_triple() {
     (void)g;
 }
 
-void fibonacci_sum() {
-    int f0 = 0, f1 = 1;
-    int acc = 0;
-    for (int i = 0; i < 10; ++i) {
-        acc += f0;
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)acc;
-}
-
 extern "C" int lucid_bridge();
-extern "C" void misty_quartz();
-extern "C" void calm_marble();
+extern "C" void gentle_maple();
+extern "C" void bright_marble();
 
 int main() {
     arithmetic_sum();
     binomial_small();
     count_vowels();
     shift_right();
-    fibonacci_step();
     count_down();
     gcd_triple();
-    fibonacci_sum();
-    misty_quartz();
-    calm_marble();
+    gentle_maple();
+    bright_marble();
     return lucid_bridge();
 }
