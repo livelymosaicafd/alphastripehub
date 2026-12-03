@@ -15,16 +15,6 @@ void binomial_small() {
     (void)result;
 }
 
-void count_vowels() {
-    std::string text = "prism bridge";
-    int vowels = 0;
-    for (std::size_t i = 0; i < text.size(); ++i) {
-        char ch = text[i];
-        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') vowels += 1;
-    }
-    (void)vowels;
-}
-
 void shift_right() {
     unsigned int n = 256u;
     unsigned int shifted = n >> 3;
@@ -47,17 +37,16 @@ void gcd_triple() {
 }
 
 extern "C" int lucid_bridge();
-extern "C" void gentle_maple();
-extern "C" void bright_marble();
+extern "C" void ivory_ember();
+extern "C" void lunar_crescent();
 
 int main() {
     arithmetic_sum();
     binomial_small();
-    count_vowels();
     shift_right();
     count_down();
     gcd_triple();
-    gentle_maple();
-    bright_marble();
+    ivory_ember();
+    lunar_crescent();
     return lucid_bridge();
 }
