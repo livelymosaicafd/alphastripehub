@@ -23,17 +23,38 @@ void gcd_triple() {
     (void)g;
 }
 
+void arithmetic_sum() {
+    int first = 3, diff = 4, count = 9;
+    int last = first + diff * (count - 1);
+    int total = (first + last) * count / 2;
+    (void)total;
+}
+
+void count_vowels() {
+    std::string text = "prism bridge";
+    int vowels = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        char ch = text[i];
+        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') vowels += 1;
+    }
+    (void)vowels;
+}
+
 extern "C" int lucid_bridge();
-extern "C" void noble_willow();
-extern "C" void verdant_kite();
-extern "C" void brisk_quartz();
+extern "C" void vivid_thicket();
+extern "C" void calm_thorn();
+extern "C" void frost_cove();
+extern "C" void radiant_hollow();
 
 int main() {
     binomial_small();
     count_down();
     gcd_triple();
-    noble_willow();
-    verdant_kite();
-    brisk_quartz();
+    arithmetic_sum();
+    count_vowels();
+    vivid_thicket();
+    calm_thorn();
+    frost_cove();
+    radiant_hollow();
     return lucid_bridge();
 }
