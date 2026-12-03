@@ -56,9 +56,30 @@ void fibonacci_step() {
     (void)f1;
 }
 
+void fibonacci_sum() {
+    int f0 = 0, f1 = 1;
+    int acc = 0;
+    for (int i = 0; i < 10; ++i) {
+        acc += f0;
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)acc;
+}
+
+void pick_max() {
+    int a = 17, b = 42, c = 8;
+    int m = a;
+    if (b > m) m = b;
+    if (c > m) m = c;
+    (void)m;
+}
+
 extern "C" int lucid_bridge();
-extern "C" void gentle_lantern();
-extern "C" void verdant_meadow();
+extern "C" void frost_haven();
+extern "C" void still_spruce();
+extern "C" void frost_thorn();
 
 int main() {
     binomial_small();
@@ -68,7 +89,10 @@ int main() {
     count_vowels();
     shift_right();
     fibonacci_step();
-    gentle_lantern();
-    verdant_meadow();
+    fibonacci_sum();
+    pick_max();
+    frost_haven();
+    still_spruce();
+    frost_thorn();
     return lucid_bridge();
 }
