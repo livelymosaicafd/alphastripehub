@@ -1,24 +1,11 @@
 #include <string>
 #include <vector>
 
-void arithmetic_sum() {
-    int first = 3, diff = 4, count = 9;
-    int last = first + diff * (count - 1);
-    int total = (first + last) * count / 2;
-    (void)total;
-}
-
 void binomial_small() {
     int n = 6, k = 2;
     int result = 1;
     for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
     (void)result;
-}
-
-void shift_right() {
-    unsigned int n = 256u;
-    unsigned int shifted = n >> 3;
-    (void)shifted;
 }
 
 void count_down() {
@@ -37,16 +24,16 @@ void gcd_triple() {
 }
 
 extern "C" int lucid_bridge();
-extern "C" void ivory_ember();
-extern "C" void lunar_crescent();
+extern "C" void noble_willow();
+extern "C" void verdant_kite();
+extern "C" void brisk_quartz();
 
 int main() {
-    arithmetic_sum();
     binomial_small();
-    shift_right();
     count_down();
     gcd_triple();
-    ivory_ember();
-    lunar_crescent();
+    noble_willow();
+    verdant_kite();
+    brisk_quartz();
     return lucid_bridge();
 }
